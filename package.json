@@ -2,14 +2,23 @@
   "name": "damso-product-slider",
   "version": "1.0.0",
   "main": "products.js",
+  "description": "GSAP + Vite demo for product slider",
   "scripts": {
     "dev": "vite",
-    "build": "vite build"
+    "build": "node ./node_modules/vite/bin/vite.js build",
+    "preview": "vite preview"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "vite",
+    "gsap",
+    "product-slider",
+    "frontend"
+  ],
+  "author": "Worapon Jintajirakul",
   "license": "ISC",
-  "description": "",
+  "engines": {
+    "node": ">=18"
+  },
   "devDependencies": {
     "vite": "^7.1.9"
   },
